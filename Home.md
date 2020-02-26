@@ -1,0 +1,1 @@
+Information on Datagateway can be found in the [Scigateway wiki](https://github.com/ral-facilities/scigateway/wiki)
