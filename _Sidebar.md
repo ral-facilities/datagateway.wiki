@@ -1,8 +1,8 @@
 * Development
   * [Messaging](https://github.com/ral-facilities/scigateway/wiki/Messaging)
 * Deployment
-  * [DataGateway Settings](https://github.com/ral-facilities/datagateway/wiki/SciGateway-settings)
-  * [Deploying DataGateway](https://github.com/ral-facilities/datagateway/wiki/Deploying-Datagateway)
+  * [DataGateway Settings](https://github.com/ral-facilities/datagateway/wiki/DataGateway-settings)
+  * [Deploying DataGateway](https://github.com/ral-facilities/datagateway/wiki/Deploying-DataGateway)
 * Releasing
   * [Release process](https://github.com/ral-facilities/scigateway/wiki/Release-process)
 * Plugins
