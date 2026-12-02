@@ -8,7 +8,6 @@ You can also reference the Typescript type of the settings files here: [dataview
 - `apiUrl`: Required, a string pointing to the relevant `datagateway-api` instance. e.g. `https://example.com/datagateway-api`
 - `downloadApiUrl`: Required, a string pointing to the relevant `datagateway-download-api` instance. e.g. `https://example.com/topcat`
 - `idsUrl`: Required, a string pointing to the relevant `ids.server` instance. e.g. `https://example.com/ids`. Note that this is only really currently used by ISIS direct download at the moment, so if not using these features then can be an arbitrary value. Will probably be refactored in the future.
-- `icatUrl`: Required, a string pointing to the relevant `icat.server` instance. e.g. `https://example.com/icat`. Technically only required by search at the moment, but placing it here as it's a required setting there.
 - `routes`: Required, the relevant plugin routes you want to expose to SciGateway. It's a list of objects. In most instances just copying this value from the example settings file is suffcient.
   - `section`: Required, a string which indicates which section header of the SciGateway sidebar this link should be places
   - `link`: Required, a string which indicates the path this link should link to, e.g. `/download`. Note this acts as the primary key
@@ -55,6 +54,7 @@ You can also reference the Typescript type of the settings files here: [dataview
 
 ### datagateway-search
 
+- `icatUrl`: Required, a string pointing to the relevant `icat.server` instance. e.g. `https://example.com/icat`.
 - `searchableEntities`: Optional, a list of `Datafile`, `Dataset` and `Investigation` - controls which entities can be searched. e.g. `["Investigation"]` means only investigations are searchable. Defaults to all 3 searchable.
 - `minNumResults`: Optional, a number passed to the lucene search indicating the minimum number of results you want to be returned. Defaults to 10
 - `maxNumResults`: Optional, a number passed to the lucene search indicating the maximum number of results you want to be returned. Defaults to 100
