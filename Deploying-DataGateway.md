@@ -1,0 +1,1 @@
+See https://gitlab.stfc.ac.uk/scd-seg/datagateway-services/docker-datagateway for Docker compose examples
