@@ -36,7 +36,7 @@ You can also reference the Typescript type of the settings files here: [dataview
 - `dataCiteUrl`: Optional, a string pointing to the relevant  DataCite REST api instance. This is required if you want to enable DOI minting related functionality. This should point to either test datacite (`https://api.test.datacite.org/`) or real datacite (`https://api.datacite.org/`)
 - `doiHandleUrl`: Optional, a string denoting what to prefix plain DOI (`10.XXXX/YYYYYY`) with to create DOI links. Defaults to `https://doi.org`.
 - `bioportalUrl`: Optional, a string pointing to the relevant BioPortal API instance. Note that this often needs to be your own machine that you set up a reverse proxy to the BioPortal API as the BioPortal API requires an API key to be provided.
-- `rorApiUrl`: Optional, a string pointing to the relevant  ROR REST api instance. You need to set this to `https://ror.org` if you're using DOI minting features.
+- `rorApiUrl`: Optional, a string pointing to the relevant  ROR REST api instance. You need to set this to `https://api.ror.org/v2/organizations` if you're using DOI minting features.
 
 ### datagateway-download
 
@@ -50,7 +50,7 @@ You can also reference the Typescript type of the settings files here: [dataview
 - `dataCiteUrl`: Optional, a string pointing to the relevant  DataCite REST api instance. This is required if you want to enable DOI minting related functionality. This should point to either test datacite (`https://api.test.datacite.org/`) or real datacite (`https://api.datacite.org/`)
 - `doiHandleUrl`: Optional, a string denoting what to prefix plain DOI (`10.XXXX/YYYYYY`) with to create DOI links. Defaults to `https://doi.org`.
 - `bioportalUrl`: Optional, a string pointing to the relevant BioPortal API instance. Note that this often needs to be your own machine that you set up a reverse proxy to the BioPortal API as the BioPortal API requires an API key to be provided.
-- `rorApiUrl`: Optional, a string pointing to the relevant  ROR REST api instance. You need to set this to `https://ror.org` if you're using DOI minting features.
+- `rorApiUrl`: Optional, a string pointing to the relevant  ROR REST api instance. You need to set this to `https://api.ror.org/v2/organizations` if you're using DOI minting features.
 
 ### datagateway-search
 
